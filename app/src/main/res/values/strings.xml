@@ -1,0 +1,353 @@
+<resources>
+    <string name="app_name">Mast.Ai</string>
+    <string name="milk_type1">Milk Type</string>
+    <string name="go">Go</string>
+    <string name="dosage_ml_hint">Info Missing</string>
+    <string name="milk_spinner">Milk Type</string>
+    <string name="udder_1">Udder Condition</string>
+    <string name="select_milk_type">Select Milk Type</string>
+    <string name="select_udder_condition">Select Udder Condition</string>
+    <string name="causative_agents">Causative Agents</string>
+    <string name="medicine_of_choice">Medicine of Choice</string>
+    <string name="nutrition">Nutrition</string>
+    <string name="management_details">Management Details</string>
+    <string name="normal_animal">Normal Animal</string>
+    <string name="not_required">Not Required</string>
+    <string name="it_s_perfect">It\'s Perfect</string>
+    <string name="keep_hygiene_better">Keep Hygiene Better</string>
+    <string name="e_coli_staph_strep" translatable="false">E-Coli Staph., Strep.</string>
+    <string name="immune_boosters_short_acting_amoxicillin_tubes" translatable="false">Immune Boosters, Short Acting Amoxicillin Tubes</string>
+    <string name="check_acidosis_n_e" translatable="false">Check Acidosis,N.E</string>
+    <string name="review_post_dip_sops" translatable="false" >Review Post-Dip SOPs</string>
+    <string name="e_coli_streptococcus_staph_aureaus" translatable="false">E-Coli, Streptococcus, Staph. aureaus</string>
+    <string name="immune_boosters" translatable="false">Immune Boosters</string>
+    <string name="check_acidosis_check_n_e" translatable="false">Check Acidosis Check N.E</string>
+    <string name="a_minor_breech_in_hygiene_check_milk_parlor" translatable="false">A Minor Breech in Hygiene, Check Milk Parlor</string>
+    <string name="amoxicillin_tylosin_oxytetra_imm_remember_no_fever_yet" translatable="false">Amoxicillin, Tylosin, Oxytetra Imm (Remember No Fever yet)</string>
+    <string name="severe_imbalanced_ration_low_energy" translatable="false">Severe Imbalanced Ration, Low Energy</string>
+    <string name="check_machine_pressure_isolate_and_massage_udder" translatable="false">Check Machine Pressure, Isolate and Massage Udder</string>
+    <string name="staph_aureus_strep_agalactiae" translatable="false">Staph aureus, Strep agalactiae</string>
+    <string name="oxytetra_i_v_anti_inf_massage_udder_on" translatable="false">Oxytetra I.V, Anti-Inf, Massage Udder-On</string>
+    <string name="check_serum_electrolytes" translatable="false">Check Serum Electrolytes</string>
+    <string name="check_bedding_ph" translatable="false">Check bedding pH</string>
+    <string name="injury_staph_aureus_strep_aglactiae" translatable="false">Injury, Staph. aureus, Strep aglactiae</string>
+    <string name="oxytetracycline_i_v_sulpha_drugs_anti_inf_udder_massage_with_steroids" translatable="false">Oxytetracycline I.V, Sulpha drugs, Anti Inf, Udder Massage with Steroids</string>
+    <string name="check_acidosis_alkalosis" translatable="false">Check acidosis, alkalosis</string>
+    <string name="bedding_issue_parlor_pressure_incomplete_milking" translatable="false">Bedding issue, Parlor Pressure, Incomplete Milking</string>
+    <string name="check_acidosis" translatable="false">Check acidosis, alkalosis</string>
+    <string name="bedding_issue_parlor_pressure" translatable="false">Bedding issue, Parlor Pressure</string>
+    <string name="injury_staph_aureus_strep_" translatable="false">Injury, Staph. aureus, Strep aglactiae</string>
+    <string name="oxytetracycline_penicillin_ceftiofur" translatable="false">Oxytetracycline,Penicillin,Ceftiofur</string>
+    <string name="bedding_milking_machine_wetness_isolate_animal" translatable="false">Bedding, Milking Machine, Wetness, Isolate Animal</string>
+    <string name="check_acidosis_alkalosis_mycotoxins" translatable="false">Check acidosis, alkalosis, Mycotoxins</string>
+    <string name="injury_staph_aureus_e_coli_bacillus_cereus" translatable="false">Injury, Staph. aureus, E-coli, Bacillus Cereus</string>
+    <string name="oxytetracycline_penicillin_ceftiofur_toxin_chelators" translatable="false">Oxytetracycline,Penicillin, Ceftiofur, Toxin Chelators</string>
+    <string name="check_acidosis_alkalosis_mycotoxins_check_serum_electrolyte" translatable="false">Check acidosis, alkalosis, Mycotoxins, Check Serum electrolytes</string>
+    <string name="check_fever_again_soft_bedding_milking_machine_wetness_isolate_animal_massage_udder" translatable="false">Check Fever again,Soft Bedding, Milking Machine, Wetness, Isolate Animal, Massage Udder</string>
+    <string name="staph_aureus_e_coli_strep_dysgalactiae" translatable="false">Staph. aureus, E-coli, Strep. dysgalactiae</string>
+    <string name="oxytetracycline_penicillin_ceftiofur_toxinchelators" translatable="false">Oxytetracycline,Penicillin, Ceftiofur, Toxin Chelators</string>
+    <string name="check_acidosis_alkalosis_mycotoxins_checkserum_electrolytes" translatable="false">Check acidosis, alkalosis, Mycotoxins, Check Serum electrolytes</string>
+    <string name="stripping_5_6_times_check_fever_again_soft_bedding_milking_machine_wetness_isolate_animal" translatable="false">Stripping 5–6 times,Check Fever again,Soft Bedding, Milking Machine, Wetness, Isolate Animal</string>
+    <string name="injury_parturition_ca_p_imbalance_acidosis_leptospira_red_yeast" translatable="false">Injury,Parturition,Ca:P Imbalance,Acidosis,Leptospira, Red Yeast</string>
+    <string name="linco_spectino_penicillin_n_strep_vit_k_c_transamine_ca_p_avoid_ant_inf" translatable="false">Linco-Spectino.,Penicillin,-Strep.,Vit K,C,Transamine,Ca:P(Avoid Ant-Inf)</string>
+    <string name="check_acidosis_alkalosis_mycotoxins_fodder_toxicity_ca_p" translatable="false">Check acidosis, alkalosis, Mycotoxins, Fodder Toxicity, Ca:P</string>
+    <string name="soft_bedding_milking_machine_pressure" translatable="false">Soft Bedding, Milking Machine Pressure</string>
+    <string name="injury_parturition_ca_p_imbalance_leptospira_nocardia" translatable="false">Injury,Parturition,Ca:P Imbalance, Leptospira, Nocardia.</string>
+    <string name="tulathromycin_enroflox_florfenicol_vit_k_c_ca_transamine_avoid_anti_inf" translatable="false">Tulathromycin, Enroflox.,Florfenicol,Vit(K,C),Ca,Transamine(Avoid Anti-Inf)</string>
+    <string name="check_acidosis_alkalosis_mycotoxins_foddertoxicity_ca_p" translatable="false">Check acidosis, alkalosis, Mycotoxins, Fodder Toxicity, Ca:P</string>
+    <string name="soft_bedding_milkingmachine_pressure" translatable="false">Soft Bedding, Milking Machine Pressure</string>
+    <string name="injury_e_coli_nocardia_staph_strept" translatable="false">Injury,E-Coli, Nocardia. , Staph., Strept.</string>
+    <string name="pen_strep_amoxicillin_clauvanate_udder_cream_vit_k_transamine_avoid_anti_inf" translatable="false">Pen/Strep, Amoxicillin/Clauvanate,Udder Cream, Vit K, Transamine(Avoid Anti-Inf)</string>
+    <string name="keratinization_potential_mastitis_bugs_enterobacter_citrobacter_ca_p" translatable="false">Keratinization, Potential Mastitis bugs, Enterobacter,Citrobacter,Ca:P</string>
+    <string name="ca_p_check_dry_period_ration" translatable="false">Ca:P, Check Dry Period Ration</string>
+    <string name="reasonable_dry_period_udder_massage_wait_for_next_lactation_cull_rationally" translatable="false">Reasonable Dry Period, Udder Massage, Wait for Next lactation-Cull rationally</string>
+    <string name="potential_mastitis_bugs_poor_dry_period_streptococcus_uberis_arcanobacterium" translatable="false">Potential Mastitis Bugs,Poor Dry Period, Streptococcus uberis,Arcanobacterium</string>
+    <string name="potent_antibiotics_at_upper_limit_at_initial_stage_toxin_binders_steroids_blitz_therapy" translatable="false">Potent Antibiotics at upper limit at Initial stage, Toxin binders, Steroids, Blitz therapy</string>
+    <string name="ca_p_toxin_binders_target_low_production" translatable="false">Ca:P, Toxin Binders,Target Low Production</string>
+    <string name="check_parlor_cip_milking_practices_bedding_flies" translatable="false">Check Parlor CIP, Milking Practices, Bedding, Flies</string>
+    <string name="potential_bugs_for_mastitis_especially_e_coli_streptococcus_agalactiae" translatable="false">Potential Bugs for Mastitis especially E-coli, Streptococcus agalactiae</string>
+    <string name="cephalosporins_framycetin_stripping_blitz_therapy_intravenous_toxin_binders" translatable="false">Cephalosporins,Framycetin, Stripping, Blitz Therapy, Intravenous Toxin Binders</string>
+    <string name="all_main_environmental_factors_bugs_antibiotic_resistance_low_immunity_in_herd" translatable="false">All Main+Environmental Factors/Bugs, Antibiotic Resistance,Low Immunity in Herd</string>
+    <string name="cephalosporins_udder_dipping_in_oxytetracycline_bath_stripping_i_v_toxin_binders" translatable="false">Cephalosporins,Udder Dipping in Oxytetracycline Bath, Stripping,I.V Toxin Binders</string>
+    <string name="machine_pressure_parlor_hygiene_post_predip_failure_separate_such_animals" translatable="false">Machine Pressure,Parlor Hygiene, Post-PreDip Failure, Separate such animals</string>
+    <string name="cephalosporin_framycetin_stripping_followed_by_intramammary_blitz_therapy_i_v_ca_p" translatable="false">Cephalosporin, Framycetin, Stripping followed by Intramammary, Blitz Therapy,I.V Ca/P</string>
+    <string name="linco_spectino_pen_strep_vit_k_ca_p_transamine_avoid_ant_inf_udder_massage" translatable="false">Linco-Spectino., Pen-Strep., Vit K, Ca:P, Transamine, (Avoid Ant-Inf), Udder Massage</string>
+    <string name="linco_spectino_tulathromycin_i_m_tubes_after_continuous_stripping_ca_i_venous_udder_massage" translatable="false">Linco-Spectino,Tulathromycin, I.M Tubes after Continuous Stripping, Ca I.Venous, Udder Massage</string>
+    <string name="injury_parturition_ca_p_imbalance_leptospirosis_red_yeast_can_be_mycoplasma" translatable="false">Injury, Parturition, Ca:P Imbalance, Leptospirosis, Red Yeast, Can be Mycoplasma</string>
+    <string name="tulathromycin_linco_spectino_pen_strep_vit_k_ca_p_transamine_avoid_ant_inf" translatable="false">Tulathromycin, Linco-Spectino,Pen-Strep, Vit K, Ca:P,Transamine(Avoid Ant-Inf)</string>
+    <string name="tulathromycin_linco_spectino_vit_k_transamine_i_v_ca_stripping_i_m_tubes" translatable="false">Tulathromycin, Linco-Spectino, Vit K, Transamine,I.V Ca, Stripping+I.M Tubes</string>
+    <string name="potential_mastitis_bugs_e_coli_leptospirosis_mycoplasma_ca_p_imbalance" translatable="false">Potential Mastitis Bugs, E-Coli, Leptospirosis, Mycoplasma,Ca:P Imbalance</string>
+    <string name="linco_spectino_tulathromycin_tylo_gent_transamine_ca_p_i_v_toxin_binders_udder_creams" translatable="false">Linco-Spectino, Tulathromycin, Tylo-Gent,Transamine, Ca:P, I.V Toxin Binders, Udder Creams</string>
+    <string name="for_fibrosis_wait_for_next_lactation_check_parlor_kpa" translatable="false">For Fibrosis-Wait for Next Lactation,Check Parlor KPa</string>
+    <string name="tulathromycin_linco_spec_i_v_ca_toxin_binders_vitk_transamine_udder_massage_stripping_i_m_tubes" translatable="false">Tulathromycin, Linco-Spec, I.V Ca, Toxin Binders, VitK, Transamine, Udder Massage,Stripping+I.M Tubes</string>
+    <string name="injury_pressure_milking_leptospirosis_mycoplasma_nocardia_arcanobacterium" translatable="false">Injury,Pressure Milking, Leptospirosis, Mycoplasma, Nocardia, Arcanobacterium</string>
+    <string name="florfenicol_floroquinolones_tulathromycin_tilmicosin_udder_cream_i_m_tubes" translatable="false">Florfenicol, Floroquinolones, Tulathromycin,Tilmicosin,Udder Cream, I.M tubes</string>
+    <string name="seasonal_nutritional_infectious_reasons" translatable="false">Seasonal,Nutritional, Infectious Reasons</string>
+    <string name="anti_inflammatory_for_first_detection_antibiotic_on_succeeding_days_immune_boosters" translatable="false">Anti-Inflammatory for first detection,Antibiotic on Succeeding days, Immune Boosters</string>
+    <string name="amoxicillin_ceftiofur_vigorous_stripping_and_i_m_tubes_i_v_oral_toxin_binders_immune_boosters" translatable="false">Amoxicillin,Ceftiofur, Vigorous stripping and I.M tubes, I.V/Oral Toxin Binders,Immune Boosters</string>
+    <string name="injury_staph_aureus_strep_agalactiae_nocardia_arcanobacterium" translatable="false">Injury, Staph aureus,Strep. agalactiae, Nocardia, Arcanobacterium</string>
+    <string name="oxytetracycline_i_v_preferably_potentiated_sulpha_pen_strep_udder_massage_anti_inf" translatable="false">Oxytetracycline I.V (Preferably), Potentiated Sulpha,Pen-Strep,Udder Massage, Anti-Inf</string>
+    <string name="oxytetracycline_s_a_slow_i_v_preferably_potentiated_sulpha_i_m_tubes_anti_inf_udder_massage" translatable="false">Oxytetracycline (S.A Slow I.V Preferably), Potentiated Sulpha, I.M Tubes, Anti-Inf, Udder Massage</string>
+    <string name="cephalosporins_udder_dipping_in_oxytetracycline_bath_i_m_tubes_i_v_toxin_binders_stripping_to_drain_milk" translatable="false">Cephalosporins, Udder Dipping in Oxytetracycline bath, I.M Tubes, I.V Toxin binders, Stripping to drain milk</string>
+    <string name="keratinization_leptospirosis_mycoplasma_ca_p_other_potential_bugs_pressure_milking" translatable="false">Keratinization,leptospirosis,mycoplasma,ca/p, other potential bugs, pressure milking</string>
+    <string name="any_potential_microorganism_anti_nutritional_substance" translatable="false">Any Potential Microorganism, Anti-Nutritional substance</string>
+    <string name="anti_inflammatory_antibiotics_i_v_toxin_binders" translatable="false">Anti-Inflammatory, Antibiotics, I.V toxin binders</string>
+    <string name="target_immunity_energy_and_ph_factors" translatable="false">Target Immunity/Energy and pH factors</string>
+    <string name="pen_strep_amoxicillin_clavaunate_udder_cream_flunixin_i_m_tubes_i_v_toxin_binders" translatable="false">Pen-Strep, Amoxicillin, Clavaunate, Udder Cream, Flunixin, I.M tubes,I.V Toxin Binders</string>
+    <string name="cefalosporins_florfenicol_i_v_toxin_binders_stripping_i_m_tubes_flunixin_udder_cream" translatable="false">Cefalosporins,Florfenicol,I.V Toxin Binders, Stripping+I.M tubes, Flunixin,Udder Cream</string>
+    <string-array name="spinner">
+        <item>Normal</item>
+        <item>Flakes</item>
+        <item>Clots</item>
+        <item>Watery</item>
+    </string-array>
+    <string-array name="spinner2">
+        <item>Normal</item>
+        <item>Small Abscess</item>
+        <item>Hard</item>
+        <item>Fibrosis</item>
+        <item>Gangrene</item>
+    </string-array>
+    <string-array name="spinner3">
+        <item>Normal</item>
+        <item>Pinkish</item>
+        <item>Red</item>
+        <item>Pure Blood</item>
+        <item>Brownish</item>
+    </string-array>
+    <string-array name="spinner4">
+        <item>Normal</item>
+        <item>Fever</item>
+        <item>Fever+Toxemia</item>
+        <item>Hypothermia/Downer</item>
+    </string-array>
+    <string-array name="spinner5">
+        <item>Normal</item>
+        <item>Ulceration</item>
+        <item>Vesicles</item>
+    </string-array>
+    <string-array name="spinnerFirstDrug">
+        <item>Penicillin</item>
+        <item>Oxytetracycline</item>
+        <item>Amoxicillin</item>
+        <item>Cefixime</item>
+        <item>Ceftriaxone</item>
+        <item>Gentamycin</item>
+        <item>Enrofloxacin</item>
+        <item>Tylosin</item>
+        <item>Spectinomycin</item>
+        <item>Chloramphenicol</item>
+        <item>Lincomycin</item>
+        <item>Trimethoprim</item>
+        <item>Streptomycin</item>
+        <item>Colistin</item>
+        <item>Tulathromycin</item>
+        <item>Clarithromycin</item>
+        <item>Florfenicol</item>
+        <item>Tiamulin</item>
+        <item>Rifampin</item>
+        <item>Norfloxacin</item>
+        <item>Erythromycin</item>
+        <item>Doxycycline</item>
+        <item>Metronidazole</item>
+        <item>Bacitracin</item>
+
+
+    </string-array>
+    <string-array name="spinnerSecondDrug">
+        <item>Penicillin</item>
+        <item>Oxytetracycline</item>
+        <item>Amoxicillin</item>
+        <item>Cefixime</item>
+        <item>Ceftriaxone</item>
+        <item>Gentamycin</item>
+        <item>Enrofloxacin</item>
+        <item>Tylosin</item>
+        <item>Spectinomycin</item>
+        <item>Chloramphenicol</item>
+        <item>Lincomycin</item>
+        <item>Trimethoprim</item>
+        <item>Streptomycin</item>
+        <item>Colistin</item>
+        <item>Tulathromycin</item>
+        <item>Clarithromycin</item>
+        <item>Florfenicol</item>
+        <item>Tiamulin</item>
+        <item>Rifampin</item>
+        <item>Norfloxacin</item>
+        <item>Erythromycin</item>
+        <item>Doxycycline</item>
+        <item>Metronidazole</item>
+        <item>Bacitracin</item>
+
+    </string-array>
+
+
+    <!-- Strings used for fragments for navigation -->
+
+    <string name="injury_parturition_ca_p_imbalance_leptospira_mycoplasma" translatable="false">Injury,Parturition,Ca:P Imbalance, Leptospira, Mycoplasma</string>
+    <string name="tulathromycin_enroflox_florfenicol_vit_k_c_cap_transamine_avoid_anti_inf" translatable="false" >Tulathromycin, Enroflox.,Florfenicol,Vit(K,C),Ca,Transamine(Avoid Anti-Inf)</string>
+    <string name="check_acidosis_alkalosis_mycotoxins_fodders_toxicity_ca_p" translatable="false">Check acidosis, alkalosis, Mycotoxins, Fodder Toxicity, Ca:P</string>
+    <string name="soft_bedding_milk_machine_pressure" translatable="false">Soft Bedding, Milking Machine Pressure</string>
+    <string name="injury_parturition_ca_p_imbalances_leptospira_mycoplasma" translatable="false">Injury,Parturition,Ca:P Imbalance, Leptospira, Mycoplasma</string>
+    <string name="linco_spec_tulethro_florfenicol_vit_k_c_i_v_ca_p_toxin_binders_transamine_avoid_ant_inf_i_m_tubes" translatable="false">Linco-Spec, Tulethro.,Florfenicol,Vit(K,C),I.V Ca/P/Toxin Binders,Transamine(Avoid Anti-Inf),I.M tubes</string>
+    <string name="check_acidosis_alkalosis_mycotoxin_fodder_toxicity_ca_p" translatable="false">Check acidosis, alkalosis, Mycotoxins, Fodder Toxicity, Ca:P</string>
+    <string name="soft_bedding_milking_machines_pressure" translatable="false">Soft Bedding, Milking Machine Pressure</string>
+    <string name="injury_leptospirosis_red_yeast_fodder_toxicity_parturition_ca_p" translatable="false">Injury,Leptospirosis,Red Yeast, Fodder Toxicity,Parturition,Ca:P</string>
+    <string name="penicillin_strep_amoxi_clauvanate_cephalosporins_vit_k_transamine_ca_p_i_v" translatable="false">Penicillin-Strep,Amoxi-Clauvanate,Cephalosporins, Vit K, Transamine, Ca:P I.V,</string>
+    <string name="injury_leptospirosis_red_yeast_arcanobacterium_nocardia_fodder_toxicity_parturition_ca_p" translatable="false">Injury,Leptospirosis,Red Yeast,Arcanobacterium,Nocardia, Fodder Toxicity,Parturition,Ca:P</string>
+    <string name="penicillin_strep_amoxi_clauvanate_cephalosporins_vit_k_transamine_cap_i_v" translatable="false">Penicillin-Strep,Amoxi-Clauvanate,Cephalosporins, Vit K, Transamine, Ca:P I.V,</string>
+    <string name="mycoplasma_leptospirosis_red_yeast_arcanobacterium_nocardia_fodder_toxicity_ca_p" translatable="false">Mycoplasma,Leptospirosis,Red Yeast,Arcanobacterium,Nocardia, Fodder Toxicity,Ca:P</string>
+    <string name="linco_spec_tulethro_amoxi_clauvanate_cephalosporins_vit_k_transamine_ca_p_i_v_i_mm_tubes_oxy_udder_bath_tub" translatable="false">Linco-Spec,Tulethro,Amoxi-Clauvanate,Cephalosporins, Vit K, Transamine, Ca:P I.V,I.Mm Tubes,Oxy Udder Bath/Tub</string>
+    <string name="agressive_disinfection_of_milking_machines_feeding_stalls_bedding_area_culling_of_animals" translatable="false">Aggressive Disinfection of Milking Machines,Feeding stalls,Bedding area, Culling of Animals</string>
+    <string name="mycoplasma_leptospirosis_red_yeast_arcanobacterium_nocardia_fodder_toxicity_parturition_ca_p" translatable="false">Mycoplasma,Leptospirosis,Red Yeast,Arcanobacterium,Nocardia, Fodder Toxicity,Parturition,Ca:P</string>
+    <string name="penicillin_strep_amoxi_clauvanate_cephalosporins_vit_k_transamine_ca_p_i_v_i_mm_tubes" translatable="false">Penicillin-Strep,Amoxi-Clauvanate,Cephalosporins, Vit K, Transamine, Ca:P I.V,I.Mm Tubes</string>
+    <string name="check_machine_pressure_aggressive_hygiene_issues_in_bedding_milking_machine_revise_culling_protocols" translatable="false">Check Machine Pressure, Aggressive Hygiene Issues in Bedding,Milking Machine,Revise Culling Protocols</string>
+    <string name="metabolic_disorder_staph_strep_e_coli_nerve_suppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetracycline_i_v_multivitamin_mineral_i_mm_tubes_steroid_pregnancy_safe" translatable="false">Penicillin-Strep,Oxytetracycline, I.V MultiVitamin/Mineral, I.Mm Tubes, Steroid(Pregnancy Safe)</string>
+    <string name="soft_bedding_physiotherapy_hygiene_stripping_with_disinfection" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection</string>
+    <string name="metabolic_disorder_staph_strep_e_coli_arcanobacterium_nerve_suppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Arcanobacterium,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetra_i_v_multivitamin_mineral_steroid_pregnancy_safe" translatable="false">Penicillin-Strep,Oxytetra, I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe)</string>
+    <string name="soft_bedding_physiotherapy_hygiene_stripping_with_disinfection_udder_massage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="metabolic_disorder_staph_strep_e_coli_arcanobacterium_nervesuppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Arcanobacterium,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetra_i_v_multivitamin_mineral_steroid_pregnancy_safe_oxy_udder_bath_tub" translatable="false">Penicillin-Strep,Oxytetra, I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),Oxy Udder Bath/Tub</string>
+    <string name="soft_bedding_physiotherapy_hygiene_stripping_with_disinfection_uddermassage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="metabolic_disorders_staph_strep_e_coli_arcanobacterium_nerve_suppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Arcanobacterium,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetra_bath_cephalosporins_i_v_multivitamin_mineral_steroid_pregnancy_safe_im_m_tubes_stripping" translatable="false">Penicillin-Strep,Oxytetra bath,Cephalosporins, I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),IM.m Tubes+Stripping</string>
+    <string name="softbedding_physiotherapy_hygiene_stripping_with_disinfection_udder_massage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="metabolic_disorder_staph_strep_e_coli_injury_nerve_suppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Injury,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetra_i_v_multivitamin_mineral_steroid_pregnancy_safe_tranexamic_vitk" translatable="false">Penicillin-Strep,Oxytetra, I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),Tranexamic,VitK</string>
+    <string name="lower_mycotoxins_poisonous_fodder" translatable="false">Low N.E, Mycotoxins, Poisonous Fodder</string>
+    <string name="soft_beddingphysiotherapy_hygiene_stripping_with_disinfection_udder_massage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="metabolic_disorders_staph_strep_e_coli_leptospira_mycoplasma_injury_nerve_suppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Leptospira,Mycoplasma,Injury,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetra_linco_spec_tulethro_cephalosporins_i_v_multivitamin_mineral_steroid_pregnancy_safe_tranexamic_vitk_im_m_tubes" translatable="false">Penicillin-Strep,Oxytetra,Linco-spec,Tulethro,Cephalosporins I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),Tranexamic,VitK,IM.m tubes</string>
+    <string name="lower_mycotoxins_poisonous_feed" translatable="false">Low N.E, Mycotoxins, Poisonous Fodder</string>
+    <string name="soft_bedding_physiotherapy_hygiene_stripping_with_disinfectionuddermassage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="metabolic_disorder_staph_strep_e_coli_leptospira_mycoplasma_injury_nerve_suppressionindigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Leptospira,Mycoplasma,Injury,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetra_linco_spec_tulethro_cephalosporins_i_v_multivitamin_mineral_steroid_pregnancy_safe_tranexamic_vitk_im_mtubes" translatable="false">Penicillin-Strep,Oxytetra,Linco-spec,Tulethro,Cephalosporins I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),Tranexamic,VitK,IM.m tubes</string>
+    <string name="low_n_e_mycotoxins_poisonous_fodder" translatable="false">Low N.E, Mycotoxins, Poisonous Fodder</string>
+    <string name="soft_bedding_physiotherapy_hygiene_stripping_withdisinfection_uddermassage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="metabolic_disorder_staph_strep_e_coli_leptospira_mycoplasma_injury_nerve_suppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Leptospira,Mycoplasma,Injury,Nerve Suppression, Indigestion</string>
+    <string name="penicillinstrep_oxytetra_linco_spec_tulethro_cephalosporins_i_v_multivitamin_mineral_steroid_pregnancy_safe_tranexamic_vitk_im_m_tubes" translatable="false">Penicillin-Strep,Oxytetra,Linco-spec,Tulethro,Cephalosporins I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),Tranexamic,VitK,IM.m tubes</string>
+    <string name="low_n_mycotoxins_poisonous_fodder" translatable="false">Low N.E, Mycotoxins, Poisonous Fodder</string>
+    <string name="soft_bedding_physiotherapy_hygiene_stripping_withdisinfection_udder_massage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="metabolicdisorderstaph_strep_e_coli_leptospira_mycoplasma_injury_nerve_suppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Leptospira,Mycoplasma,Injury,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetra_linco_spec_tulethro_cephalosporins_i_v_multivitamin_mineral_steroid_pregnancy_safetranexamic_vitk" translatable="false">Penicillin-Strep,Oxytetra,Linco-spec,Tulethro,Cephalosporins I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),Tranexamic,VitK</string>
+    <string name="lower_mycotoxin_poisonous_fodder" translatable="false">Low N.E, Mycotoxins, Poisonous Fodder</string>
+    <string name="soft_bedding_physiotherapy_hygienestripping_with_disinfection_udder_massage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="metabolic_disorder_staph_strep_e_coli_leptospira_mycoplasma_injury_nervesuppression_indigestion" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Leptospira,Mycoplasma,Injury,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_linco_spec_tulethro_cephalosporins_i_v_multivitamin_mineral_steroid_pregnancy_safe_tranexamicvitk_oxy_udder_tub" translatable="false">Penicillin-Strep,Linco-spec,Tulethro,Cephalosporins I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),Tranexamic,VitK,Oxy Udder Tub</string>
+    <string name="low_n_e_mycotoxin_poisonous_fodder" translatable="false">Low N.E, Mycotoxins, Poisonous Fodder</string>
+    <string name="soft_bedding_physiotherapy_hygiene_stripping_withdisinfectionudder_massage" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="bovine_mammalitis_note_for_parallel_mastitis_signs_select_them_separately_with_others_as_normal" translatable="false">Bovine Mammalitis Note: For Parallel Mastitis signs select them separately with Others as Normal</string>
+    <string name="good_antiseptic_dressing_glycerin_ribavirin_mixed_in_glycerin_oxytetra_mixed_in_vaseline" translatable="false">Good Antiseptic dressing,Glycerin, Ribavirin mixed in Glycerin, Oxytetra mixed in Vaseline</string>
+    <string name="improve_immunity" translatable="false">Improve Immunity</string>
+    <string name="soft_bedding_hygiene_stripping_with_disinfection" translatable="false">Soft bedding, Hygiene, Stripping with Disinfection</string>
+    <string name="cow_pox_pseudo_cow_pox_bovine_mammalitis_fmd_note_for_parallel_mastitis_signs_select_them_separately_with_others_as_normal" translatable="false">Cow pox, Pseudo Cow-Pox, Bovine Mammalitis, FMD Note: For Parallel Mastitis signs select them separately with Others as Normal</string>
+    <string name="good_antiseptic_dressing_glycerin_ribavirin_mixed_in_glycerin_oxytetra_mixed_in_vaseline_for_fmd_go_for_parallel_parenteral_rx" translatable="false">Good Antiseptic dressing,Glycerin, Ribavirin mixed in Glycerin, Oxytetra mixed in Vaseline(For FMD Go for Parallel Parenteral Rx)</string>
+    <string name="improve_immunity_" translatable="false">Improve Immunity</string>
+    <string name="soft_bedding_hygiene_stripping_withdisinfection" translatable="false">Soft bedding, Hygiene, Stripping with Disinfection</string>
+    <string name="blood_tinge_n">Blood Tinge</string>
+    <string name="select_color_noted_n" translatable="false">Select Color Noted</string>
+    <string name="health_status_n">Health Status</string>
+    <string name="health_status_of_animal_n" translatable="false">Health Status of Animal</string>
+    <string name="injury_staph_strep_nocardia_mycoplasma_leptospira" translatable="false">Injury,Staph,Strep, Nocardia, Mycoplasma, Leptospira</string>
+    <string name="injury_e_coli_nocardia_arcanobacterium_mycoplasma_leptospira_strep_staph" translatable="false">Injury,E-coli, Nocardia, Arcanobacterium, Mycoplasma, Leptospira,Strep,Staph</string>
+    <string name="injury_leptospirosis_red_yeast_arcanobacterium_nocardia_fodder_toxicity_parturition_ca_p_n" translatable="false">Injury,Leptospirosis,Red Yeast,Arcanobacterium,Nocardia, Fodder Toxicity,Parturition,Ca:P</string>
+    <string name="penicillin_strep_amoxi_clauvanate_cephalosporins_vit_k_transamine_ca_p_i_v_i_mm_tubes_n" translatable="false">Penicillin-Strep,Amoxi-Clauvanate,Cephalosporins, Vit K, Transamine, Ca:P I.V,I.Mm Tubes</string>
+    <string name="immune_boosters_short_acting_amoxicillin_tubes_anti_inflammatory" translatable="false">Immune-boosters,Short-Acting Amoxicillin tubes, Anti-Inflammatory</string>
+    <string name="metabolic_disorder_nerve_suppression_parturition_ca_p_imbalance_indigestion" translatable="false">Metabolic Disorder, Nerve Suppression, Parturition, Ca:P Imbalance, Indigestion</string>
+    <string name="multi_minerals_vitamins_i_v_steroids_pregnancy_safe_physiotherapy_rumenotorics" translatable="false">Multi-Minerals/Vitamins I.V, Steroids(Pregnancy safe),Physiotherapy, Rumenotorics</string>
+    <string name="low_n_e_imbalanced_ration_give_multi_minerals_vitamins_regularly" translatable="false">Low N.E, Imbalanced Ration, Give Multi-Minerals/Vitamins regularly</string>
+    <string name="soft_bedding_regular_manure_removal_exercise_massage_check_for_joint_detachments" translatable="false">Soft Bedding, Regular Manure Removal, Exercise, Massage, Check for Joint detachments</string>
+    <string name="metabolic_disorder_staph_strep_e_coli_arcanobacterium_nerve_suppression_indigestion_n" translatable="false">Metabolic Disorder, Staph,Strep, E-Coli,Arcanobacterium,Nerve Suppression, Indigestion</string>
+    <string name="penicillin_strep_oxytetra_i_v_multivitamin_mineral_steroid_pregnancy_safe_im_m_tubes_stripping_n" translatable="false">Penicillin-Strep,Oxytetra, I.V MultiVitamin/Mineral,Steroid(Pregnancy Safe),IM.m Tubes+Stripping</string>
+    <string name="soft_bedding_physiotherapy_hygiene_stripping_with_disinfection_udder_massage_n" translatable="false">Soft bedding, Physiotherapy, Hygiene, Stripping with Disinfection, Udder Massage</string>
+    <string name="entering_button">Entering Button</string>
+    <string name="decision_panel_ahead" translatable="false">Decision panel ahead</string>
+
+    <string-array name="language_options">
+        <item>English</item>
+        <item>Urdu</item>
+        <item>Hindi</item>
+        <!-- Add other languages as needed -->
+    </string-array>
+
+    <string-array name="language_values">
+        <item>en</item> <!-- English -->
+        <item>ur</item>
+        <item>hi</item>
+    </string-array>
+    <!-- Strings used for fragments for navigation -->
+
+    <string name="check_interaction">Check Interaction</string>
+    <string name="antagonism">antagonism\n</string>
+    <string name="fda_approved">fda_approved</string>
+    <string name="no_effect" />
+    <string name="ulcer">Ulcer</string>
+    <string name="vesicles">Vesicles</string>
+    <string name="others_click_go_first">Others (Click Go First)</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="drug_interaction">Drug Interaction</string>
+    <string name="click_for_mastitis_check">CLICK FOR MASTITIS CHECK</string>
+    <string name="check_antibiotic_interaction">Check Antibiotic Interaction</string>
+    <string name="synergism1">Synergism</string>
+    <string name="not_studied_1">Not Studied</string>
+    <string name="vetrameez_gmail_com" translatable="false">vetrameez@gmail.com</string>
+    <string name="missed_please_contact_me" translatable="false">Missed...Please Contact me</string>
+    <string name="only_1_antibiotic_or_one_synergistic_combination_at_a_time">ONLY 1 ANTIBIOTIC OR ONE SYNERGISTIC COMBINATION AT A TIME</string>
+    <string name="consult_authorized_professional_only" translatable="false">CONSULT AUTHORIZED PROFESSIONAL ONLY</string>
+    <string name="calculate_dosage">Calculate Dosage</string>
+    <string name="select_animal">Select Animal</string>
+    <string name="goat_sheep">Goat/Sheep</string>
+    <string name="buffalo_cow">Buffalo/Cow</string>
+    <string name="live_weight_of_animal">Live Weight of Animal</string>
+    <string name="calculate">Calculate</string>
+    <string name="injectable_in_ml">Injectable in ml</string>
+    <string name="how_much_mg_in_1_ml">How much mg in 1 ml</string>
+    <string name="mg">mg</string>
+    <string name="kg">kg</string>
+    <string name="ml">ml</string>
+    <string name="for_injectables_only">For Injectables only</string>
+    <string name="minimum">Minimum</string>
+    <string name="maximum">Maximum</string>
+    <string name="language_options">Language Options</string>
+    <string name="check_acidosis_alkalosis_mycotoxins_check_serum_electrolytes" translatable="false">Check Acidosis,Alkalosis,Mycotoxins,Check Serum Electrolytes</string>
+    <string name="only_injectables_oral_solutions_in_goats">Only Injectables/Oral Solutions in Goats</string>
+    <string name="injectables_oral_solutions_in_goats_sheep">Injectables/Oral Solutions in Goats/Sheep</string>
+    <string name="medicine_in_ml">Medicine in ml</string>
+    <string name="medicine_in_ml_max">Medicine in ml</string>
+    <string name="medicine_in_ml_buff">Medicine in ml</string>
+    <string name="medicine_in_ml_buffalo">Medicine in ml</string>
+    <string name="for_injectables_and_oral_solutions_in_l_a">For Injectables and Oral Solutions in L.A</string>
+    <string name="milk_examination" translatable="false">Milk Examination</string>
+    <string name="medicine_in_ml_goat_sheep" translatable="false">Dose</string>
+    <string name="medicine_in_ml_goat_sheep_max">max dose</string>
+    <string name="staph_aureus_e_coli_strep_dysglactiae" />
+    <string name="oxytetracycline_penicillin_ceftiofur_toxiinchelators" />
+    <string name="check_acidosis_alkalosis_mycotoxinsm_check_serum_electrolytes" />
+    <string name="linco_spectino_penc_n_strep_vit_k_c_transamine_ca_p_avoid_ant_inf" />
+    <string name="tulethromycin_enroflox_florfenicol_vit_k_c_cap_transamine_avoid_anti_inf" />
+    <string name="tulethromycin_enroflox_florfenicol_vit_k_c_ca_transamine_avoid_anti_inf" />
+    <string name="linco_spectino_tulethromycin_i_m_tubes_after_contnuous_stripping_ca_i_venous_udder_massage" />
+    <string name="tulethromycin_linco_spectino_pen_strep_vit_k_ca_p_transamine_avoid_ant_inf" />
+    <string name="linco_specto_tulathromycin_tylo_gent_transamine_ca_p_i_v_toxin_binders_udder_creams" />
+    <string name="oxytetracycline_s_a_slow_i_v_preferrably_potentiated_sulpha_i_m_tubes_anti_inf_udder_massage" />
+    <string name="soft_bedding_regular_manure_removal_excercise_massage_check_for_joint_detachments" />
+    <string name="penicil_strep_oxytetra_bath_cephalosporins_i_v_multivitamin_mineral_steroid_pregnancy_safe_im_m_tubes_stripping" />
+    <string name="low_n_e_mycotoxins_poisonousfodder" />
+    <string name="metabolicdisorder_staph_strep_e_coli_leptospira_mycoplasma_injury_nerve_suppression_indigestion" />
+    <string name="low_n_emycotoxins_poisonous_fodder" />
+    <string name="low_n_e_mycotoxinspoisonousfodder" />
+    <string name="lown_e_mycotoxins_poisonous_fodder" />
+    <string name="low_mycotoxins_poisonous_fodder" />
+    <string name="bovine_mammalitis_note_for_parallel_mastitis_signs_select_them_seperately_with_others_as_normal" />
+    <string name="cow_pox_pseudo_cow_pox_bovine_mammalitis_fmd_note_for_parallel_mastitis_signs_select_them_seperately_with_others_as_normal" />
+    <string name="check_acidosis_alkalosis_mycotoxins_check_serum_ectrolytes" />
+    <string name="staph_aureus_e_coli_strep_dysglactiae_">Staph. aureus, E-coli, Strep. dysglactiae</string>
+    <string name="linco_spec_pen_strep_vit_k_c_transamine_ca_p_no_anti_inf">Linco-Spec, Pen-Strep,Vit K/C, Transamine, Ca:P, No Anti-Inf.</string>
+    <string name="penicil_strep_oxytetra_bath_cephalosporin_i_v_multivitamin_mineral_steroid_pregnancy_safe_im_m_tubes_stripping">Penicillin, Strep, Oxytetra_Bath</string>
+    <string name="low_mycotoxins_poisonous_fodders">Lower Mycotoxins, Poisonous Fodders</string>
+
+
+</resources>

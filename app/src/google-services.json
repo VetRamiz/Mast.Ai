@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "65186292372",
+    "project_id": "mastai-74802",
+    "storage_bucket": "mastai-74802.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:65186292372:android:49d57f8142926e0c96ca81",
+        "android_client_info": {
+          "package_name": "com.vetrameez.mastai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXNvgUeXvvliDhO-N4Vt4FOb-DLe2JG7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

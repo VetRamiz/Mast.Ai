@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_color"
+    tools:context=".Goat_Dosage">
+
+    <!-- Ad View at Top -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adView"
+        android:layout_width="391dp"
+        android:layout_height="83dp"
+        android:layout_marginTop="40dp"
+        app:adSize="BANNER"
+        app:adUnitId="ca-app-pub-7198781860680952/6533590858"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.493"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="291dp"
+        android:layout_height="44dp"
+        android:layout_marginTop="12dp"
+        android:text="@string/injectables_oral_solutions_in_goats_sheep"
+        android:textColor="@color/cardview_dark_background"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.433"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/adView" />
+
+    <!-- Drug Selection -->
+    <Spinner
+        android:id="@+id/spinnerDrug"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="35dp"
+        android:layout_marginLeft="15dp"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView4" />
+
+    <!-- MG/ML Input -->
+    <EditText
+        android:id="@+id/mg_ml"
+        android:layout_width="215dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="15dp"
+        android:autofillHints=""
+        android:textColorHint="@color/md_theme_secondary"
+        android:hint="@string/how_much_mg_in_1_ml"
+        android:inputType="number"
+        android:textColor="@color/cardview_dark_background"
+        app:layout_constraintEnd_toStartOf="@+id/textView"
+        app:layout_constraintHorizontal_bias="0.266"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/spinnerDrug" />
+
+    <!-- Animal Weight Input -->
+    <EditText
+        android:id="@+id/animal_weight"
+        android:layout_width="215dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="46dp"
+        android:layout_marginLeft="15dp"
+        android:autofillHints=""
+        android:textColorHint="@color/md_theme_secondary"
+        android:hint="@string/live_weight_of_animal"
+        android:inputType="number"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toStartOf="@+id/textView2"
+        app:layout_constraintHorizontal_bias="0.238"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mg_ml" />
+
+    <!-- Calculate Button -->
+    <Button
+        android:id="@+id/calculate_dosage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="@string/calculate"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.448"
+        android:textColor="?attr/colorOnSurface"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/animal_weight" />
+
+    <!-- Minimum Dosage Result -->
+    <EditText
+        android:id="@+id/dosage_ml"
+        android:layout_width="119dp"
+        android:layout_height="75dp"
+        android:layout_marginStart="36dp"
+        android:layout_marginTop="30dp"
+        android:autofillHints=""
+        android:hint="@string/medicine_in_ml_goat_sheep"
+        android:inputType="number"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/calculate_dosage" />
+
+    <!-- Maximum Dosage Result -->
+    <EditText
+        android:id="@+id/maxdosage_ml"
+        android:layout_width="125dp"
+        android:layout_height="71dp"
+        android:layout_marginTop="30dp"
+        android:autofillHints=""
+        android:hint="@string/medicine_in_ml_goat_sheep_max"
+        android:inputType="number"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.522"
+        app:layout_constraintStart_toEndOf="@+id/dosage_ml"
+        app:layout_constraintTop_toBottomOf="@+id/calculate_dosage" />
+
+    <!-- MG Label -->
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginEnd="40dp"
+        android:text="@string/mg"
+        android:textColor="#455A64"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.833"
+        app:layout_constraintStart_toEndOf="@+id/mg_ml"
+        app:layout_constraintTop_toBottomOf="@+id/spinnerDrug" />
+
+    <!-- KG Label -->
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="40dp"
+        android:text="@string/kg"
+        android:textColor="#616161"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.879"
+        app:layout_constraintStart_toEndOf="@+id/animal_weight"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <!-- Minimum Label -->
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="52dp"
+        android:text="@string/minimum"
+        android:textSize="14sp"
+        android:textColor="@color/cardview_dark_background"
+        app:layout_constraintBottom_toTopOf="@+id/dosage_ml"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/calculate_dosage"
+        app:layout_constraintVertical_bias="0.523" />
+
+    <!-- Maximum Label -->
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="5dp"
+        android:text="@string/maximum"
+        android:textSize="14sp"
+        android:textColor="@color/cardview_dark_background"
+        app:layout_constraintBottom_toTopOf="@+id/maxdosage_ml"
+        app:layout_constraintEnd_toEndOf="@+id/maxdosage_ml"
+        app:layout_constraintStart_toStartOf="@+id/maxdosage_ml"
+        app:layout_constraintTop_toBottomOf="@+id/calculate_dosage"
+        app:layout_constraintVertical_bias="0.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

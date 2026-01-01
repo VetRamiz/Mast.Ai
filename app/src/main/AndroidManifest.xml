@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MastAi"
+        tools:targetApi="36">
+        <!-- Add this property element inside your application tag -->
+        <property
+            android:name="android.adservices.AD_SERVICES_CONFIG"
+            android:resource="@xml/ga_ad_services_config"
+            tools:replace="android:resource"/>
+        <activity
+            android:name=".Goat_Dosage"
+            android:exported="false" />
+        <activity
+            android:name=".Buffalo_Dosage"
+            android:exported="false" />
+        <activity
+            android:name=".DoseCalculation"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-7198781860680952~2844493444" />
+
+        <activity
+            android:name=".med"
+            android:exported="false" />
+        <activity
+            android:name=".DefaultResults"
+            android:exported="false" />
+        <activity
+            android:name=".not_studied"
+            android:exported="false" />
+        <activity
+            android:name=".noeffect"
+            android:exported="false" />
+        <activity
+            android:name=".fda"
+            android:exported="false" />
+        <activity
+            android:name=".antagonism"
+            android:exported="false" />
+        <activity
+            android:name=".Double"
+            android:exported="false" />
+        <activity
+            android:name=".DrugInteractions"
+            android:exported="false" />
+        <activity
+            android:name=".Disclaimer"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- MainActivity declaration -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Result55"
+            android:exported="false" />
+        <activity
+            android:name=".Result54"
+            android:exported="false" />
+        <activity
+            android:name=".Result53"
+            android:exported="false" />
+        <activity
+            android:name=".Result52"
+            android:exported="false" />
+        <activity
+            android:name=".Result51"
+            android:exported="false" />
+        <activity
+            android:name=".Result50"
+            android:exported="false" />
+        <activity
+            android:name=".Result49"
+            android:exported="false" />
+        <activity
+            android:name=".Result48"
+            android:exported="false" />
+        <activity
+            android:name=".Result47"
+            android:exported="false" />
+        <activity
+            android:name=".Result46"
+            android:exported="false" />
+        <activity
+            android:name=".Result45"
+            android:exported="false" />
+        <activity
+            android:name=".Result44"
+            android:exported="false" />
+        <activity
+            android:name=".Result43"
+            android:exported="false" />
+        <activity
+            android:name=".Result42"
+            android:exported="false" />
+        <activity
+            android:name=".Result41"
+            android:exported="false" />
+        <activity
+            android:name=".Result40"
+            android:exported="false" />
+        <activity
+            android:name=".Result39"
+            android:exported="false" />
+        <activity
+            android:name=".Result38"
+            android:exported="false" />
+        <activity
+            android:name=".Result37"
+            android:exported="false" />
+        <activity
+            android:name=".Result36"
+            android:exported="false" />
+        <activity
+            android:name=".Result35"
+            android:exported="false" />
+        <activity
+            android:name=".Result34"
+            android:exported="false" />
+        <activity
+            android:name=".Result33"
+            android:exported="false" />
+        <activity
+            android:name=".Result32"
+            android:exported="false" />
+        <activity
+            android:name=".Result31"
+            android:exported="false" />
+        <activity
+            android:name=".Result30"
+            android:exported="false" />
+        <activity
+            android:name=".Result29"
+            android:exported="false" />
+        <activity
+            android:name=".Result28"
+            android:exported="false" />
+        <activity
+            android:name=".Result3F"
+            android:exported="false" />
+        <activity
+            android:name=".Result27"
+            android:exported="false" />
+        <activity
+            android:name=".Result26"
+            android:exported="false" />
+        <activity
+            android:name=".Result25"
+            android:exported="false" />
+        <activity
+            android:name=".Result24"
+            android:exported="false" />
+        <activity
+            android:name=".Result23"
+            android:exported="false" />
+        <activity
+            android:name=".Result22"
+            android:exported="false" />
+        <activity
+            android:name=".Result21"
+            android:exported="false" />
+        <activity
+            android:name=".Result20"
+            android:exported="false" />
+        <activity
+            android:name=".Result19"
+            android:exported="false" />
+        <activity
+            android:name=".Result18"
+            android:exported="false" />
+        <activity
+            android:name=".Result17"
+            android:exported="false" />
+        <activity
+            android:name=".Result16"
+            android:exported="false" />
+        <activity
+            android:name=".Result15"
+            android:exported="false" />
+        <activity
+            android:name=".Result14"
+            android:exported="false" />
+        <activity
+            android:name=".Result13"
+            android:exported="false" />
+        <activity
+            android:name=".Result12"
+            android:exported="false" />
+        <activity
+            android:name=".Result11"
+            android:exported="false" />
+        <activity
+            android:name=".Result10"
+            android:exported="false" />
+        <activity
+            android:name=".Result9"
+            android:exported="false" />
+        <activity
+            android:name=".Result8"
+            android:exported="false" />
+        <activity
+            android:name=".Result7"
+            android:exported="false" />
+        <activity
+            android:name=".Result6"
+            android:exported="false" />
+        <activity
+            android:name=".Result5"
+            android:exported="false" />
+        <activity
+            android:name=".Result4"
+            android:exported="false" />
+        <activity
+            android:name=".Result3"
+            android:exported="false" />
+        <activity
+            android:name=".Result2"
+            android:exported="false" />
+        <activity
+            android:name=".NewActivity1"
+            android:exported="false" />
+        <activity
+            android:name=".Result1"
+            android:exported="false" />
+    </application>
+
+</manifest>
