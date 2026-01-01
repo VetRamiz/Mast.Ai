@@ -1,15 +1,43 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Gradle
+.gradle/
+build/
+
+# Local configuration
 local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# OS / Logs
+.DS_Store
+*.log
+
+# Android build outputs
+*.apk
+*.aab
+output-metadata.json
+captures/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Keystore (security)
+*.jks
+*.keystore
+
+# Google services
+google-services.json
+
+# Profiling
+*.hprof
